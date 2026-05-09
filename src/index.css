@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --display: 'Playfair Display', Georgia, serif;
+  --thai: 'Noto Sans Thai', sans-serif;
+  --body: 'Noto Sans Thai', ui-sans-serif, system-ui, sans-serif;
+  color: #224c35;
+  background: #fffaf0;
+  font-family: var(--body);
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #fffaf0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
